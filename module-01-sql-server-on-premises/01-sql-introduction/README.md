@@ -14,7 +14,7 @@ Each topic includes:
 
 | # | Topic | Note | Hands-on | DBA |
 |---|-------|------|----------|-----|
-| 1 | Study Environment Setup | [A0001](notes/A0001-study-environment-setup.md) | — | — |
+| 1 | Study Environment Setup | [A0001](notes/A0001-study-environment-setup.md)<br>[A0036 - Hyper-V Network Configuration](notes/A0036-hyper-v-network-configuration.md) | — | — |
 | 2 | Collation | [A0002](notes/A0002-collation.md) | [Q0001](scripts/Q0001-collation.sql) | [INST-Q0001 - Collation](../../dba-scripts/SQL-instance-information/INST-Q0001-collation.sql) |
 | 3 | SQL Server Installation | [A0003](notes/A0003-sql_server-installation.md) | — | — |
 | 4 | Connectivity Troubleshooting | [A0004](notes/A0004-sql-server-connectivity-troubleshooting.md) | — | [CONN-Q0001 - Active Connections](../../dba-scripts/SQL-connections/CONN-Q0001-active-connections.sql) |

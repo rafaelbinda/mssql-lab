@@ -76,6 +76,8 @@ Requisitos do Hyper-V: Hipervisor detectado. Recursos necessários para o Hyper-
 → Selecionar Realtek (não usar wireless)  
 → Salvar, nesse momento Vai desligar a rede e religar
 
+→ Para configurar e validar a comunicação entre o host e a VM, consulte [A0036 – Hyper-V Network Configuration](A0036-hyper-v-network-configuration.md).
+
 ---
 
 ## 5 - Criar Nova Máquina Virtual
