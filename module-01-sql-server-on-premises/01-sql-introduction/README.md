@@ -35,6 +35,6 @@ Utilities used during environment setup and troubleshooting.
 
 | Tool | Description |
 |------|------------|
-| [Enable Hyper-V on Windows Home](../tools/A0001_X_EnableHyperV_Windows_Home.bat) | Enables Hyper-V feature on Windows Home |
-| [PortQry](../tools/A0003_X_PortQry.zip) | Network port troubleshooting tool |
-| [sp_WhoIsActive](../tools/Q0001-sp_whoisactive-v11.32.sql) | SQL Server activity monitoring tool |
+| [Enable Hyper-V on Windows Home](tools/A0001_X_EnableHyperV_Windows_Home.bat) | Enables Hyper-V feature on Windows Home |
+| [PortQry](tools/A0003_X_PortQry.zip) | Network port troubleshooting tool |
+| [sp_WhoIsActive](tools/Q0001-sp_whoisactive-v11.32.sql) | SQL Server activity monitoring tool |

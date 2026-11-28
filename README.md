@@ -73,16 +73,16 @@ module-05-query-tuning/             [planned]
 
 | Prefix   | Type             | Example                          |
 |----------|------------------|----------------------------------|
-| `Q####`  | Lab script       | `Q0029-page-restore.sql`         |
+| `Q####`  | Lab script       | `Q0029-sql-successful-multiple-page-restore.sql`         |
 | `A####`  | Study note (.md) | `A0031-page-restore.md`          |
 
 ### DBA utility scripts (`dba-scripts/`)
 
 | Prefix       | Category                   | Example                               |
 |--------------|----------------------------|---------------------------------------|
-| `INST-Q####` | Instance information       | `INST-Q0021-data-page-inspection.sql` |
+| `INST-Q####` | Instance information       | `INST-Q0020-suspect-pages-history-overview.sql` |
 | `CONN-Q####` | Connections                | `CONN-Q0001-active-connections.sql`   |
-| `TRAN-Q####` | Transactions / Concurrency | `TRAN-Q0001-blocking-queries.sql`     |
+| `TRAN-Q####` | Transactions / Concurrency | `TRAN-Q0001-blocking-troubleshooting-queries.sql`     |
 | `PROC-Q####` | Stored procedures          | `PROC-Q0001-procedures-metadata.sql`  |
 | `FUNC-Q####` | Functions                  | `FUNC-Q0001-function-metadata.sql`    |
 | `VIEW-Q####` | Views                      | `VIEW-Q0001-view-metadata.sql`        |
