@@ -252,6 +252,14 @@ Também é importante evitar conexões automáticas de:
 
 ## 12 - Conexão via sqlcmd
 
+Instale o sqlcmd rapidamente (via Winget)
+
+Se estiver no Windows 10 ou 11, basta rodar este comando no PowerShell para baixar e instalar a versão oficial da Microsoft:
+
+```cmd
+winget install Microsoft.Sqlcmd
+ ```
+
 Com a instância em modo single-user, a conexão recomendada é via `sqlcmd`  
 Exemplo para instância default:
 
@@ -273,6 +281,16 @@ sqlcmd -S SRVSQLSERVER\NOMEINSTANCIA -E
 
 Para instância default, normalmente não é necessário informar `\MSSQLSERVER` no nome da conexão  
 `MSSQLSERVER` é o nome interno da instância default, mas a conexão normalmente usa apenas o nome do servidor  
+
+
+Dica extra para a sua senha no PowerShell
+
+Como a sua senha contém o caractere @ (1XYz_r3@2026), o PowerShell pode interpretá-lo como um operador especial (splatting) e causar erro de sintaxe ou falha de login.  
+Sempre coloque a senha entre aspas simples:
+```cmd
+sqlcmd -S SRVSQLSERVER -U MyUser -P '1XYz_r3@2026'
+```
+
 
 ---
 
